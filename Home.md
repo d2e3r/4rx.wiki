@@ -4,7 +4,6 @@ Introduction and Download of Deep Glow 2 v1.1.0 Plugin for After Effects
 
 - Deep Glow 2 Free Download (Mac) - **[Download](https://dlgram.com/Dglow-m)**
 
-**Password** : `maxeffect.ir`
 
 ***
 
